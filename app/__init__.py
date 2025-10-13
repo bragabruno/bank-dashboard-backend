@@ -1,0 +1,1 @@
+# FastAPI Bank Dashboard Application
